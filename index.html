@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080509" />
+  <title>for rei, always ♡</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="waiting-to-open">
+  <div class="envelope-scene" id="envelopeScene">
+    <div class="envelope-wrap" role="button" tabindex="0" aria-label="Open your anniversary letter" onclick="openAnniversaryLetter()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openAnniversaryLetter();}">
+      <div class="letter-peek" aria-hidden="true">
+        <span>HI BB,</span>
+        <span>happy anniversary ♡</span>
+        <span class="letter-doodle">✿</span>
+      </div>
+      <div class="envelope">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter"></div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <button class="seal" id="openLetter" type="button" aria-label="Open your letter" onclick="openAnniversaryLetter()">♡</button>
+      </div>
+      <p class="envelope-caption">for my baby</p>
+      <p class="envelope-hint">tap the little heart</p>
+    </div>
+  </div>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <main class="page">
+    <header class="intro">
+      <h1>Happy Anniversary Baby&lt;3</h1>
+    </header>
+
+    <section class="bouquet" aria-label="Pink ASCII stargazer lily bouquet">
+      <div class="garden">
+        <pre id="art">growing a little garden...</pre>
+      </div>
+    </section>
+
+    <div class="music-control">
+      <button id="musicToggle" type="button" aria-label="Play the song" aria-pressed="false" title="Play the song">
+        <span class="music-icon">♫</span>
+      </button>
+      <audio id="anniversaryAudio" preload="auto">
+        <source src="everywhere-everything.mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+
+    <section class="love-note" aria-label="A message for you">
+      <div class="letter-topline"><span>to my favorite person</span><span>♡</span></div>
+      <p>HI BB HAPPY ANNIVERSARYY!</p>
+      <p>i just wanna say that thank you so much for staying with me and keep loving me. I really appreciate you mahal ko and sobrang sobrang swerte ko because i have you in my life and i really dont know how to live with u. And i really enjoy being with you and i love to keep loving u for the rest of my life.</p>
+      <p>And If I could choose again and again, in every version of my life, I'd still find my way back to you. I want to share the little things, the big moments, the ordinary days, and even the difficult ones with you. Sobrang mahal na mahal kita and i hope someday we can get married na i really wanna spend the rest of my life with you:D</p>
+      <p>And i really appreciate all the things that u did for me and thank you so much for staying with me i love you so much baby ko and i will support u forever and stay by ur side whatever the situation is mi amor. I'll always going to be ur best friend, boyfriend, husband, massager, chef, and many more and i will take care of you forever mi amor:D I LOVE YOU SO SO SO MUCH AND HAPPY ANNIVERSARY BABY!!:D</p>
+    </section>
+
+    <aside class="photo-rail photo-rail-left" aria-label="Rolling photo memories">
+      <div class="photo-track photo-track-up">
+        <img src="photos/us-cozy-moment.jpg" alt="A cozy photo of us together" />
+        <img src="photos/little-tv-corner.jpg" alt="A little nostalgic room corner" />
+        <img src="photos/silly-selfie.jpg" alt="A playful selfie of us" />
+        <img src="photos/tv-and-teddy.jpg" alt="The TV and teddy bear" />
+        <img src="photos/us-outside.jpg" alt="A photo of us outside" />
+        <img src="photos/us-cozy-moment.jpg" alt="A cozy photo of us together" />
+        <img src="photos/little-tv-corner.jpg" alt="A little nostalgic room corner" />
+        <img src="photos/silly-selfie.jpg" alt="A playful selfie of us" />
+        <img src="photos/tv-and-teddy.jpg" alt="The TV and teddy bear" />
+        <img src="photos/us-outside.jpg" alt="A photo of us outside" />
+      </div>
+    </aside>
+    <aside class="photo-rail photo-rail-right" aria-label="Rolling photo memories">
+      <div class="photo-track photo-track-down">
+        <img src="photos/tv-and-teddy.jpg" alt="The TV and teddy bear" />
+        <img src="photos/us-outside.jpg" alt="A photo of us outside" />
+        <img src="photos/us-cozy-moment.jpg" alt="A cozy photo of us together" />
+        <img src="photos/silly-selfie.jpg" alt="A playful selfie of us" />
+        <img src="photos/little-tv-corner.jpg" alt="A little nostalgic room corner" />
+        <img src="photos/tv-and-teddy.jpg" alt="The TV and teddy bear" />
+        <img src="photos/us-outside.jpg" alt="A photo of us outside" />
+        <img src="photos/us-cozy-moment.jpg" alt="A cozy photo of us together" />
+        <img src="photos/silly-selfie.jpg" alt="A playful selfie of us" />
+        <img src="photos/little-tv-corner.jpg" alt="A little nostalgic room corner" />
+      </div>
+    </aside>
+    <footer>
+      <p class="closing"><em>i love you -lai</em></p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
